@@ -1,0 +1,6 @@
+
+Install-Package Npgsql.EntityFrameworkCore.PostgreSQL
+Install-Package Microsoft.EntityFrameworkCore.Tools
+Install-Package Microsoft.EntityFrameworkCore.Design
+
+Scaffold-DbContext "Host=localhost;Port=5432;Database=shoes;Username=ilay;Password=5432" Npgsql.EntityFrameworkCore.PostgreSQL -OutputDir Models -Context DbContext -Force
